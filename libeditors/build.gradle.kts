@@ -1,7 +1,6 @@
 // Engine bridge: JNI binding to the C++ engine (V8 + sdkjs + core rendering)
 plugins {
     id("com.android.library")
-    kotlin("android")
 }
 
 // The native core (libx2t and the engine) is only included when the app is built
@@ -71,23 +70,20 @@ android {
     }
 
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
     }
 
-    kotlinOptions {
-        jvmTarget = "17"
-    }
-
-    sourceSets["main"].java.srcDir(if (hasNativeCore) "src/native/java" else "src/nativeStub/java")
+    sourceSets["main"].kotlin.directories.add(if (hasNativeCore) "src/native/java" else "src/nativeStub/java")
     if (hasNativeCore) {
-        sourceSets["main"].assets.srcDirs("src/native/assets", engineAssetsDir)
+        // A File: the SourceSet API takes no Provider; preBuild runs the tasks that fill it
+        sourceSets["main"].assets.srcDirs("src/native/assets", engineAssetsDir.get().asFile)
     }
 }
 
 // The parts of sdkjs the engine loads (see DoctRenderer.config and core's editors.cpp), and
 // open fonts with the metrics of the common Microsoft ones, so documents keep their layout
-val copyEngineAssets by tasks.registering(Copy::class) {
+val copyEngineAssets = tasks.register<Copy>("copyEngineAssets") {
     from(sdkjsDir) {
         include(
             "word/sdk-all-min.js",
@@ -144,7 +140,7 @@ val copyEngineAssets by tasks.registering(Copy::class) {
 
 // The licences of what the editors contain (assets/editors-licenses.html, linked from the app's
 // licences page): the third-party lists of core and sdkjs, Hunspell, the fonts and dictionaries
-val editorsLicenses by tasks.registering {
+val editorsLicenses = tasks.register("editorsLicenses") {
     val sources = listOf(mobileEditorsDir.resolve("core/3DPARTY.md"), file("$sdkjsDir/3DPARTY.md"))
     inputs.files(sources)
     val output = engineAssetsDir.map { it.file("editors-licenses.html") }
