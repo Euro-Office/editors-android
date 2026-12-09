@@ -7,23 +7,30 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.remember
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.colorResource
+import com.google.android.material.color.MaterialColors
 import lib.editors.resources.R as Resources
 
 /**
  * Material 3 in the editors' accent (day and night), with neutral greys as the views around it
- * have (the document's background, the bars): Material's own surfaces are tinted.
+ * have (the document's background, the bars): Material's own surfaces are tinted. Where the app
+ * gives its activities another accent (a server's colour), the editors take that one.
  */
 @Composable
 fun EditorTheme(content: @Composable () -> Unit) {
-    val accent = colorResource(Resources.color.editors_accent)
-    val onAccent = colorResource(Resources.color.editors_on_accent)
+    val appAccent = appAccent()
+    val accent = appAccent?.primary ?: colorResource(Resources.color.editors_accent)
+    val onAccent = appAccent?.onPrimary ?: colorResource(Resources.color.editors_on_accent)
     val bar = colorResource(Resources.color.editors_bar)
     val colors = if (isSystemInDarkTheme()) {
         darkColorScheme(
             primary = accent, onPrimary = onAccent,
-            secondaryContainer = Color(0xFF1E3A4C), onSecondaryContainer = Color(0xFFCCE6F4),
+            secondaryContainer = appAccent?.secondaryContainer ?: Color(0xFF1E3A4C),
+            onSecondaryContainer = appAccent?.onSecondaryContainer ?: Color(0xFFCCE6F4),
             // What is selected (a shape's, a chart's tab)
             tertiary = Color(0xFFFFB74D), onTertiary = Color(0xFF3E2500),
             background = Color(0xFF202124), onBackground = Color(0xFFE3E3E3),
@@ -37,7 +44,8 @@ fun EditorTheme(content: @Composable () -> Unit) {
     } else {
         lightColorScheme(
             primary = accent, onPrimary = onAccent,
-            secondaryContainer = Color(0xFFCCE6F4), onSecondaryContainer = Color(0xFF001E30),
+            secondaryContainer = appAccent?.secondaryContainer ?: Color(0xFFCCE6F4),
+            onSecondaryContainer = appAccent?.onSecondaryContainer ?: Color(0xFF001E30),
             tertiary = Color(0xFFB45F06), onTertiary = Color.White,
             background = Color(0xFFE8E8E8), onBackground = Color(0xFF1F1F1F),
             surface = Color.White, onSurface = Color(0xFF1F1F1F),
@@ -51,5 +59,26 @@ fun EditorTheme(content: @Composable () -> Unit) {
     MaterialTheme(colorScheme = colors) {
         // Icons and text outside a Surface (panels' pictures) in the theme's, not black
         CompositionLocalProvider(LocalContentColor provides colors.onSurface, content = content)
+    }
+}
+
+private class AppAccent(val primary: Color, val onPrimary: Color, val secondaryContainer: Color, val onSecondaryContainer: Color)
+
+// The activity theme's accents when they are not the editors' own (the app's theme has those otherwise)
+@Composable
+private fun appAccent(): AppAccent? {
+    val context = LocalContext.current
+    val editorsAccent = colorResource(Resources.color.editors_accent).toArgb()
+    val isDark = isSystemInDarkTheme()
+    return remember(context, editorsAccent, isDark) {
+        fun color(attr: Int) = Color(MaterialColors.getColor(context, attr, Color.Transparent.toArgb()))
+        val primary = MaterialColors.getColor(context, androidx.appcompat.R.attr.colorPrimary, editorsAccent)
+        if (primary == editorsAccent) return@remember null
+        AppAccent(
+            primary = Color(primary),
+            onPrimary = color(com.google.android.material.R.attr.colorOnPrimary),
+            secondaryContainer = color(com.google.android.material.R.attr.colorSecondaryContainer),
+            onSecondaryContainer = color(com.google.android.material.R.attr.colorOnSecondaryContainer)
+        )
     }
 }
