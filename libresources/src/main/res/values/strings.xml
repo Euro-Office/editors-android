@@ -858,7 +858,7 @@
     <string name="editors_shape_group_stars_ribbons">Stars &amp; ribbons</string>
     <string name="editors_shape_name_wedge_rect_callout">Rectangular callout</string>
     <string name="editors_shape_name_wedge_round_rect_callout">Rounded rectangular callout</string>
-    <string name="editors_shape_name_wedge_ellipse_callout">Oval сallout</string>
+    <string name="editors_shape_name_wedge_ellipse_callout">Oval callout</string>
     <string name="editors_shape_name_cloud_callout">Cloud callout</string>
     <string name="editors_shape_name_border_callout_1">Line callout 1</string>
     <string name="editors_shape_name_border_callout_2">Line callout 2</string>
@@ -1049,7 +1049,7 @@
     <string name="editors_smartart_name_captioned_pictures">Captioned Pictures</string>
     <string name="editors_smartart_name_bending_picture_caption">Bending Picture Caption</string>
     <string name="editors_smartart_name_picture_frame">PictureFrame</string>
-    <string name="editors_smartart_name_bending_picture_semi_transparent_text">Bending Picture Semi-Tranparent Text</string>
+    <string name="editors_smartart_name_bending_picture_semi_transparent_text">Bending Picture Semi-Transparent Text</string>
     <string name="editors_smartart_name_bending_picture_blocks">Bending Picture Blocks</string>
     <string name="editors_smartart_name_bending_picture_caption_list">Bending Picture Caption List</string>
     <string name="editors_smartart_name_titled_picture_blocks">Titled Picture Blocks</string>
