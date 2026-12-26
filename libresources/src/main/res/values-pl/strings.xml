@@ -214,7 +214,7 @@
     <string name="editors_doc_mobile_view">Widok mobilny</string>
     <string name="editors_text_size">Rozmiar tekstu %1$d%%</string>
     <string name="editors_doc_page_setup">Konfiguracja strony</string>
-    <string name="editors_doc_orientation">Kierunek</string>
+    <string name="editors_doc_orientation">Orientacja</string>
     <string name="editors_doc_portrait">Pionowo</string>
     <string name="editors_doc_landscape">Poziomo</string>
     <string name="editors_doc_size">Rozmiar</string>
@@ -741,4 +741,8 @@
     <string name="editors_fill_gradient">Gradient</string>
     <string name="editors_smartart_insert">SmartArt</string>
     <string name="editors_sdk_bookmark_not_defined">Błąd! Nie zdefiniowano zakładki</string>
+    <string name="editors_text_angle_up">Kąt przeciwnie do ruchu wskazówek zegara</string>
+    <string name="editors_text_angle_down">Kąt zgodnie z ruchem wskazówek zegara</string>
+    <string name="editors_convert">Konwertuj do Editor.bin (test x2t)</string>
+    <string name="editors_cells_show">Pokaż ukryte obok tego</string>
 </resources>
