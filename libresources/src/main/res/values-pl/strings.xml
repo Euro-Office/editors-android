@@ -740,7 +740,7 @@
     <string name="editors_chart_type_combo_bar_line_sec">Kolumnowy grupowany - liniowy na osi pomocniczej</string>
     <string name="editors_fill_gradient">Gradient</string>
     <string name="editors_smartart_insert">SmartArt</string>
-    <string name="editors_sdk_bookmark_not_defined">Błąd! Nie zdefiniowano zakładki</string>
+    <string name="editors_sdk_bookmark_not_defined">Błąd! Nie zdefiniowano zakładki.</string>
     <string name="editors_text_angle_up">Kąt przeciwnie do ruchu wskazówek zegara</string>
     <string name="editors_text_angle_down">Kąt zgodnie z ruchem wskazówek zegara</string>
     <string name="editors_convert">Konwertuj do Editor.bin (test x2t)</string>
@@ -784,4 +784,9 @@
     <string name="editors_slides_horizontal_in">Poziomo w</string>
     <string name="editors_slides_horizontal_out">Wyjście poziome</string>
     <string name="editors_slides_zoom_rotate">Powiększanie i obracanie</string>
+    <string name="editors_slides_seconds">%1$s s</string>
+    <string name="editors_slides_start_on_tap">Rozpocznij, dotykając ekranu</string>
+    <string name="editors_slides_delay_after">Kontynuuj później</string>
+    <string name="editors_list_style">%1$s, style %2$d</string>
+    <string name="editors_list_restart">Zrestartuj numerowanie</string>
 </resources>
