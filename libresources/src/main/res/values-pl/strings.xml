@@ -437,7 +437,7 @@
     <string name="editors_fill_stop_position">Pozycja</string>
     <string name="editors_format_suppress_line_numbers">Ukryj numerację wierszy</string>
     <string name="editors_shape_name_star_10">Gwiazda 10-ramienna</string>
-    <string name="editors_shape_name_wedge_ellipse_callout">Dymek mowy: owalny</string>
+    <string name="editors_shape_name_wedge_ellipse_callout">Owalna ramka z objaśnieniem</string>
     <string name="editors_chart_type_point_normal">Punktowy</string>
     <string name="editors_shape_group_basic_shapes">Kształty podstawowe</string>
     <string name="editors_format_page_break_before">Przerwanie strony przed</string>
