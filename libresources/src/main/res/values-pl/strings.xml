@@ -647,7 +647,7 @@
     <string name="editors_chart_type_stock_normal">Zbiory</string>
     <string name="editors_shape_name_corner">Kształt litery L</string>
     <string name="editors_sdk_equation">Wpisz tutaj równanie</string>
-    <string name="editors_shape_name_math_multiply">Znak mnożenia</string>
+    <string name="editors_shape_name_math_multiply">Pomnóż</string>
     <string name="editors_chart_trillions">Biliony</string>
     <string name="editors_chart_legend">Legenda</string>
     <string name="editors_color_automatic">Automatyczne</string>
