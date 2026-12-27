@@ -163,7 +163,7 @@
     <string name="editors_cells_vertical_align">Pionowe ustawienie</string>
     <string name="editors_cells_align_top">Góra</string>
     <string name="editors_cells_align_middle">Środek</string>
-    <string name="editors_cells_align_bottom">Wyrównaj do dołu</string>
+    <string name="editors_cells_align_bottom">Dół</string>
     <string name="editors_cells_format_general">Ogólny</string>
     <string name="editors_cells_format_number">Numer</string>
     <string name="editors_cells_format_currency">Waluta</string>
@@ -288,7 +288,7 @@
     <string name="editors_shape_name_border_callout_3">Objaśnienie linii 3</string>
     <string name="editors_shape_name_uturn_arrow">Strzałka: zawracanie</string>
     <string name="editors_shape_name_quad_arrow">Strzałka poczwórna</string>
-    <string name="editors_slides_from_bottom">Wyrównaj do dołu</string>
+    <string name="editors_slides_from_bottom">Dół</string>
     <string name="editors_fill_background">Kolor tła</string>
     <string name="editors_chart_on_ticks">Znaczniki na podziałce</string>
     <string name="editors_chart_type_pie_doughnut">Pierścieniowy</string>
