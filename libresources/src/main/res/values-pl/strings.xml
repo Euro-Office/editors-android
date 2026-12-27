@@ -165,7 +165,7 @@
     <string name="editors_cells_align_middle">Środek</string>
     <string name="editors_cells_align_bottom">Dół</string>
     <string name="editors_cells_format_general">Ogólny</string>
-    <string name="editors_cells_format_number">Liczba</string>
+    <string name="editors_cells_format_number">Numer</string>
     <string name="editors_cells_format_currency">Waluta</string>
     <string name="editors_cells_format_percent">Procent</string>
     <string name="editors_cells_format_date">Data</string>
