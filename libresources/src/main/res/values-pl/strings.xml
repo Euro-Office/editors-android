@@ -126,7 +126,7 @@
     <string name="editors_cells_delete_sheet">Usuń</string>
     <string name="editors_cells_delete_sheet_confirm">Usunąć arkusz \"%1$s\"?</string>
     <string name="editors_cells_show_sheets">Pokaż ukryte arkusze</string>
-    <string name="editors_cells_number_format">Format liczby</string>
+    <string name="editors_cells_number_format">Format liczb</string>
     <string name="editors_cells_cell_style">Styl komórki</string>
     <string name="editors_format_paragraph_background">Kolor tła</string>
     <string name="editors_cell_style_good">Dobry</string>
@@ -227,7 +227,7 @@
     <string name="editors_notes_insert_endnote">Wstaw przypis końcowy</string>
     <string name="editors_notes_location">Lokalizacja</string>
     <string name="editors_notes_start_at">Zacznij od</string>
-    <string name="editors_notes_numbering">Format</string>
+    <string name="editors_notes_numbering">Numeracja</string>
     <string name="editors_notes_continuous">Ciągłe</string>
     <string name="editors_notes_restart_section">Rozpocznij nową sekcję</string>
     <string name="editors_notes_restart_page">Rozpocznij nową stronę</string>
@@ -664,7 +664,7 @@
     <string name="editors_text_encoding">Kodowanie</string>
     <string name="editors_shape_name_flow_chart_or">Schemat blokowy: lub</string>
     <string name="editors_chart_type_pie_3d_normal">Kołowy 3D</string>
-    <string name="editors_list_numbering">Format</string>
+    <string name="editors_list_numbering">Numeracja</string>
     <string name="editors_sdk_add_first_slide">Kliknij, aby dodać pierwszy slajd</string>
     <string name="editors_shape_name_up_arrow">Strzałka w górę</string>
     <string name="editors_shape_name_curved_down_arrow">Strzałka: zakrzywiona w dół</string>
