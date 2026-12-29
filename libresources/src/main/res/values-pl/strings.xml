@@ -700,7 +700,7 @@
     <string name="editors_shape_name_flow_chart_document">Schemat blokowy: dokument</string>
     <string name="editors_shape_name_star_5">5-punktowa gwiazda</string>
     <string name="editors_shape_name_right_arrow">Strzałka: w prawo</string>
-    <string name="editors_shape_opacity">Nieprzezroczystość</string>
+    <string name="editors_shape_opacity">Przezroczystość</string>
     <string name="editors_shape_name_teardrop">Łza</string>
     <string name="editors_shape_group_figured_arrows">Strzałki</string>
     <string name="editors_shape_name_accent_callout_1">Objaśnienie: linia z paskiem wyróżniającym</string>
