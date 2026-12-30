@@ -320,7 +320,7 @@
     <string name="editors_smartart_name_equation">Równanie</string>
     <string name="editors_slides_effect">Efekt</string>
     <string name="editors_done">Gotowe</string>
-    <string name="editors_chart_no_overlay">Brak nakładki</string>
+    <string name="editors_chart_no_overlay">Bez nakładki</string>
     <string name="editors_shape_name_flow_chart_merge">Schemat blokowy: scalanie</string>
     <string name="editors_text_delimiter">Separator</string>
     <string name="editors_chart_type_line_3d">Linia 3D</string>
