@@ -96,8 +96,8 @@
     <string name="editors_format_strikeout">S</string>
     <string name="editors_text_horizontal">Poziomy</string>
     <string name="editors_text_vertical">Tekst pionowy</string>
-    <string name="editors_text_rotate_up">Przekręć tekst do góry</string>
-    <string name="editors_text_rotate_down">Przekręć tekst w dół</string>
+    <string name="editors_text_rotate_up">Obróć tekst do góry</string>
+    <string name="editors_text_rotate_down">Obróć tekst w dół</string>
     <string name="editors_password_protect">Chroń hasłem</string>
     <string name="editors_password_change">Zmień hasło</string>
     <string name="editors_password_remove">Usuń hasło</string>
@@ -783,7 +783,7 @@
     <string name="editors_slides_vertical_out">Pionowo do wewnątrz</string>
     <string name="editors_slides_horizontal_in">Poziomo w</string>
     <string name="editors_slides_horizontal_out">Wyjście poziome</string>
-    <string name="editors_slides_zoom_rotate">Powiększanie i obracanie</string>
+    <string name="editors_slides_zoom_rotate">Powiększenie i obracanie</string>
     <string name="editors_slides_seconds">%1$s s</string>
     <string name="editors_slides_start_on_tap">Rozpocznij, dotykając ekranu</string>
     <string name="editors_slides_delay_after">Kontynuuj później</string>
