@@ -467,7 +467,7 @@
     <string name="editors_sdk_odd_page">"Nieparzysta strona "</string>
     <string name="editors_smartart_name_balance">Balansować</string>
     <string name="editors_shape_name_left_up_arrow">Strzałka: w lewo i w górę</string>
-    <string name="editors_chart_type_line_normal">Obrys</string>
+    <string name="editors_chart_type_line_normal">Kontur kształtu</string>
     <string name="editors_shape_name_round_2diag_rect">Prostokąt: zaokrąglone rogi po przekątnej</string>
     <string name="editors_format_keep_next">Zachowaj z następnym</string>
     <string name="editors_slides_effect_push">Wypychanie</string>
@@ -623,7 +623,7 @@
     <string name="editors_shape_name_accent_callout_2">Objaśnienie linii 2 (pasek akcentu)</string>
     <string name="editors_shape_name_flow_chart_manual_operation">Schemat blokowy: operacja ręczna</string>
     <string name="editors_slides">Slajdy</string>
-    <string name="editors_chart_group_line">Obrys</string>
+    <string name="editors_chart_group_line">Kontur kształtu</string>
     <string name="editors_sdk_load_image">Kliknij, aby załadować obraz</string>
     <string name="editors_style_subtitle">Podtytuł</string>
     <string name="editors_shape_group_charts">Wykresy</string>
@@ -679,7 +679,7 @@
     <string name="editors_fill_pattern">Wzór</string>
     <string name="editors_chart_axis_horizontal_settings">Pozioma oś</string>
     <string name="editors_shape_name_up_down_arrow">Strzałka: w górę i w dół</string>
-    <string name="editors_shape_name_line">Obrys</string>
+    <string name="editors_shape_name_line">Kontur kształtu</string>
     <string name="editors_color_recent">Ostatnie kolory</string>
     <string name="editors_smartart_name_hierarchy">Hierarchia</string>
     <string name="editors_slides_effect_wipe">Wytrzyj</string>
