@@ -112,7 +112,7 @@
     <string name="editors_cells_refused">To nie może być tutaj wykonane, na przykład w tabeli lub w połączonych komórkach (%1$d).</string>
     <string name="editors_cells_insert_left">Wstaw kolumnę po lewej</string>
     <string name="editors_cells_insert_right">Wstaw kolumnę po prawej</string>
-    <string name="editors_cells_insert_above">Wstaw wiersz ponad</string>
+    <string name="editors_cells_insert_above">Wstaw wiersz powyżej</string>
     <string name="editors_cells_insert_below">Wstaw wiersz poniżej</string>
     <string name="editors_cells_delete_column">Usuń kolumnę</string>
     <string name="editors_cells_delete_row">Usuń wiersz</string>
@@ -124,7 +124,7 @@
     <string name="editors_cells_move_right">Przesuń w prawo</string>
     <string name="editors_cells_hide_sheet">Ukryj</string>
     <string name="editors_cells_delete_sheet">Usuń</string>
-    <string name="editors_cells_delete_sheet_confirm">Usunąć arkusz \"%1$s\"?</string>
+    <string name="editors_cells_delete_sheet_confirm">Usuń arkusz \"%1$s\"?</string>
     <string name="editors_cells_show_sheets">Pokaż ukryte arkusze</string>
     <string name="editors_cells_number_format">Format liczb</string>
     <string name="editors_cells_cell_style">Styl komórki</string>
@@ -237,7 +237,7 @@
     <string name="editors_notes_remove_endnotes">Usuń wszystkie przypisy końcowe</string>
     <string name="editors_slide_size">Rozmiar slajdu</string>
     <string name="editors_doc_margins_narrow">Wąski</string>
-    <string name="editors_doc_margins_normal">Normalna</string>
+    <string name="editors_doc_margins_normal">Normalny</string>
     <string name="editors_doc_navigation">Nawigacja</string>
     <string name="editors_doc_margins_wide">Szeroki</string>
     <string name="editors_doc_statistics">Liczba wyrazów</string>
@@ -525,7 +525,7 @@
     <string name="editors_shape_name_flow_chart_input_output">Schemat blokowy: decyzja</string>
     <string name="editors_smartart_name_tabbed_arc">Łuk z zakładkami</string>
     <string name="editors_shape_name_math_equal">Równy</string>
-    <string name="editors_comments_reply">Odpowiedzieć</string>
+    <string name="editors_comments_reply">Odpowiedz</string>
     <string name="editors_sdk_section">" -Sekcja "</string>
     <string name="editors_chart_type_bar_stack">Skumulowany słupkowy</string>
     <string name="editors_shape_name_action_button_forward_next">Przycisk Dalej lub Dalej</string>
@@ -534,7 +534,7 @@
     <string name="editors_list_multilevel">Lista wielopoziomowa</string>
     <string name="editors_save">Zapisz</string>
     <string name="editors_comment_title">Komentarz</string>
-    <string name="editors_sdk_same_as_previous">Taki sam jak poprzednio</string>
+    <string name="editors_sdk_same_as_previous">Taki sam jak poprzedni</string>
     <string name="editors_chart_left_overlay">Lewa nakładka</string>
     <string name="editors_slides_from_top_right">Prawy górny</string>
     <string name="editors_comments_unknown">Nieznany</string>
@@ -650,7 +650,7 @@
     <string name="editors_shape_name_math_multiply">Pomnóż</string>
     <string name="editors_chart_trillions">Biliony</string>
     <string name="editors_chart_legend">Legenda</string>
-    <string name="editors_color_automatic">Automatyczne</string>
+    <string name="editors_color_automatic">Automatyczny</string>
     <string name="editors_text_delimiter_space">Spacja</string>
     <string name="editors_chart_axis_horizontal">Tytuł osi poziomej</string>
     <string name="editors_format_spacing">Odstępy</string>
